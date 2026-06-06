@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Mohammed Siddiq</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .welcome-container {
+            background-color: white;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 600px;
+            animation: slideIn 0.6s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .greeting {
+            font-size: 24px;
+            color: #667eea;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        
+        .name {
+            font-size: 48px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .tagline {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+        
+        .info-section {
+            background-color: #f8f9ff;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .info-section h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .info-section p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .footer {
+            color: #999;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+        
+        .emoji {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="welcome-container">
+        <div class="emoji">👋</div>
+        
+        <p class="greeting">Welcome to my page</p>
+        <h1 class="name">Mohammed Siddiq</h1>
+        
+        <p class="tagline">
+            Hello! I'm Mohammed Siddiq, and I'm glad you're here. 
+            This is my personal welcome page where I share information about myself and my projects.
+        </p>
+        
+        <div class="info-section">
+            <h3>About Me</h3>
+            <p>
+                I'm passionate about web development, learning new technologies, and creating beautiful user experiences. 
+                I enjoy working with HTML, CSS, JavaScript, and exploring modern web frameworks.
+            </p>
+        </div>
+        
+        <div class="info-section">
+            <h3>What You'll Find Here</h3>
+            <p>
+                Explore my portfolio, learn about my projects, and discover my interests. 
+                This space is dedicated to showcasing my work and passion for coding.
+            </p>
+        </div>
+        
+        <button class="button">Explore Projects</button>
+        <button class="button">Contact Me</button>
+        
+        <div class="footer">
+            <p>&copy; 2026 Mohammed Siddiq. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
